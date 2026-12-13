@@ -1,6 +1,6 @@
 ﻿namespace BaitapcanhanEmail
 {
-    partial class Form1
+    partial class GuiEmail
     {
         /// <summary>
         /// Required designer variable.
