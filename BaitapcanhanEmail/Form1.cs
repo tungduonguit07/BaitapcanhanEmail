@@ -41,7 +41,7 @@ namespace BaitapcanhanEmail
         private async void btnGui_Click(object sender, EventArgs e)
         {
             string taiKhoan = txtGmail.Text.Trim();
-            string matKhau = txtAppPassword.Text.Replace(" ", "");   // bỏ dấu cách trong App Password
+            string matKhau = txtAppPassword.Text.Replace(" ", "");   
             string nguoiNhan = txtNguoiNhan.Text.Trim();
 
             if (taiKhoan == "" || matKhau == "" || nguoiNhan == "")
